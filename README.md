@@ -10,6 +10,6 @@ This is a personal repository compiling algorithm solutions, data structures, an
 * **`04_Geometry_Math/`**: Basic 2D geometry algorithms (calculating distances, polygon areas, line intersections) - the fundamental math for computer graphics.
 
 ## 🛠 Skills & Technologies
-* **Languages:** C++.
+* **Languages:** C, C++.
 * **Core Techniques:** Pointers, Dynamic Memory Management, OOP Design.
 * **Libraries:** Standard Template Library (STL - Vector, Map, Set, Algorithm).
